@@ -32,3 +32,4 @@ Paul pull et se retrouve avec le code de Rachydah (code d'il y a deux jours donc
 être vigilants pour ne pas perdre tout le travail et essayer de comprendre pourquoi l'ordi de Rachydah ne se met pas à la bonne version .
 - 11 mars, compréhension du problème de rachydah
 
+- TD6
