@@ -1,15 +1,16 @@
 Ecrire ici un compte rendu de chaque session de travail :
 
-- Td 1 Découverte du projet et composition des groupes
+- TD 1 Découverte du projet et composition des groupes
 
-- Td 2 Cours sur les threads
+- TD 2 Cours sur les threads
 
-- Td 3 Cours sur les Sockets
+- TD 3 Cours sur les Sockets
 
 - Td 4 Prise en main de GitHub
 On a rencontré quelques problèmes qu'on essaie de résoudre petit à petit
+J'ai fait un appel avec rachydah pour essayer de comprendre la connexion entre eclipse et github
 
-- Td 5
+- TD 5
 
 Prise en main de GitHub quelques problèmes encore par rapport au push and commit et au pull
 
