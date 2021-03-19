@@ -10,8 +10,8 @@ Semaine du 01 Mars
 
 Semaine du 08 Mars 
 
--Aider Paul a régler un problème dans les fonction de déplacement, et on a réussie a le régler. 
+-Aidé Paul a régler un problème dans les fonctions de déplacements, et on a réussie a le régler. 
 
-Problème avec les déplacement droite et bas, erreur d’itération 
+(Problème avec les déplacement droite et bas, erreur d’itération) 
 
  
