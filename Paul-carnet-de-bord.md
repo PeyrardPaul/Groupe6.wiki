@@ -22,3 +22,4 @@ J'ai crée la classe personnage au complet, mis une base de test sur la classe m
 J'ai compris le code de Mehdi sur le déplacement 
 
 - TD7
+Je me suis renseigné sur comment faire le serveur, socket, thread et client et essayé de commencer à faire les classes
