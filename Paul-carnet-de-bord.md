@@ -23,3 +23,13 @@ J'ai compris le code de Mehdi sur le déplacement
 
 - TD7
 Je me suis renseigné sur comment faire le serveur, socket, thread et client et essayé de commencer à faire les classes
+
+- TD8
+Compréhension code de Mehdi et lancer le jeu pour seulement 1 personne pour l'instant
+
+- TD9
+Apprentissage plus approfondie sur le multi-threading, le serveur client et les threads. 
+
+- TD10
+On essaye de faire une partie avec plusieurs joueurs mais pas mal de problèmes rencontrés 
+
