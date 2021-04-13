@@ -14,4 +14,13 @@ Semaine du 08 Mars
 
 (Problème avec les déplacement droite et bas, erreur d’itération) 
 
- 
+Semaine du 15 et 22 Mars 
+Compréhension de code et documentation sur les serveur et les clients 
+
+Semaine du 5 Avril 
+
+création du diaporama pour la présentation du projet 
+
+Semaine du 12 Avril 
+
+Création du diagramme de Gant
