@@ -33,3 +33,5 @@ Apprentissage plus approfondie sur le multi-threading, le serveur client et les 
 - TD10
 On essaye de faire une partie avec plusieurs joueurs mais pas mal de problèmes rencontrés 
 
+- TD11
+J'ai fini la création de plusieurs parties, et la création de quatres joueurs par parties avec la classe Partie
